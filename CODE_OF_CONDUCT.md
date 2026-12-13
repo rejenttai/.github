@@ -10,7 +10,7 @@ Harassment, discrimination, threats, sexual harassment, targeted abuse, publicat
 
 ## Scope and reporting
 
-This code applies to project-managed collaboration spaces and conduct while officially representing the project. Report concerns privately to the RejenttAI maintainers at [devteam@krypper.com](mailto:devteam@krypper.com). Include the affected project and relevant context. If the concern involves a maintainer, request handling by an uninvolved authorized maintainer where available. This is the organization's current public contact address and is intended for private correspondence. Do not publish sensitive incident details. For platform abuse, GitHub's [reporting tools](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) are also available.
+This code applies to project-managed collaboration spaces and conduct while officially representing the project. Report concerns privately to RejenttAI maintainers using the current public contact details listed on the [official organization profile](https://github.com/rejenttai). Include the affected project and relevant context. If the concern involves a maintainer, request handling by an uninvolved authorized maintainer where available. If the profile no longer provides a private contact route, do not post sensitive details publicly; use GitHub's reporting tools for platform abuse. Do not publish sensitive incident details. For platform abuse, GitHub's [reporting tools](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) are also available.
 
 ## Response
 
