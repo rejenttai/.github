@@ -23,7 +23,7 @@ For paired Engineering/Product repositories, the designated Engineering reposito
 
 ## Adoption and exceptions
 
-- Adopt an approved revision by explicit local reference or reviewed versioned copy. A reference does not establish that an agent actually loaded it.
+- Adopt an approved revision by explicit local reference or reviewed versioned copy. When copying AGENTS.md, preserve its delivery-standard link by including the matching versioned policy at the referenced relative path or replacing the link with a commit-pinned URL. Validate the reference in the adopting repository. A reference does not establish that an agent actually loaded it.
 - Record deviations with scope, rationale, approver and a review trigger or expiry when appropriate. Do not waive applicable law, access boundaries or enforced checks.
 - Update local rules through the repository's normal review process. Do not overwrite existing files or automate cross-repository updates without authorization.
 - Assess actual settings and behavior separately from documentation. A policy file does not configure GitHub or establish compliance.
