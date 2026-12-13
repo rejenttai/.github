@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "policy_version": "1.0.0",
+  "adoption": "explicit",
+  "default_mode": "advisory",
+  "statuses": [
+    "PASS",
+    "FAIL",
+    "WARNING",
+    "NOT_APPLICABLE",
+    "NOT_ADOPTED",
+    "NOT_RUN",
+    "BLOCKED",
+    "INCONCLUSIVE"
+  ],
+  "remediation_allowlist": [],
+  "required_rules": [],
+  "rules": [
+    {
+      "id": "repo.identity",
+      "outcome": "identity",
+      "assessment": "deterministic",
+      "severity": "error"
+    },
+    {
+      "id": "repo.readme",
+      "outcome": "documentation",
+      "assessment": "deterministic",
+      "severity": "warning"
+    },
+    {
+      "id": "repo.owner",
+      "outcome": "ownership",
+      "assessment": "human",
+      "severity": "error"
+    },
+    {
+      "id": "repo.community",
+      "outcome": "community",
+      "assessment": "human",
+      "severity": "warning"
+    },
+    {
+      "id": "repo.license",
+      "outcome": "licensing",
+      "assessment": "human",
+      "severity": "error"
+    },
+    {
+      "id": "repo.security",
+      "outcome": "security",
+      "assessment": "human",
+      "severity": "error"
+    },
+    {
+      "id": "repo.agent",
+      "outcome": "agent-instructions",
+      "assessment": "human",
+      "severity": "warning"
+    },
+    {
+      "id": "policy.drift",
+      "outcome": "policy-adoption",
+      "assessment": "deterministic",
+      "severity": "error"
+    },
+    {
+      "id": "delivery.evidence",
+      "outcome": "delivery",
+      "assessment": "deterministic",
+      "severity": "error"
+    },
+    {
+      "id": "delivery.review",
+      "outcome": "review",
+      "assessment": "human",
+      "severity": "error"
+    },
+    {
+      "id": "security.isolation",
+      "outcome": "isolation",
+      "assessment": "human",
+      "severity": "error"
+    }
+  ]
+}
