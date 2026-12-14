@@ -9,6 +9,7 @@ This repository defines the minimum public engineering and community standards f
 | [AGENTS.md](AGENTS.md) | Shared principles for human and automated contributors |
 | [Repository standard](policies/REPOSITORY_STANDARD.md) | Minimum repository governance and adoption |
 | [Delivery standard](policies/DELIVERY_STANDARD.md) | Development, verification, independent review and acceptance |
+| [Automation policy](AUTOMATION_POLICY.md) | PR-only governance notifications and authorization boundaries |
 | [Contributing](CONTRIBUTING.md) | Public contribution guidance |
 | [Security](SECURITY.md) | Private vulnerability reporting |
 | [Code of conduct](CODE_OF_CONDUCT.md) | Community behavior |
