@@ -17,7 +17,7 @@ These are ceilings, not permission grants. The Owner approves permissions, selec
 
 ## Adoption and exceptions
 
-For governance automation, repositories adopt an approved policy by a reviewed, local reference to its immutable full commit SHA and semantic version, or a versioned copy explicitly recording both. Dynamic adoption of engineering guidance under the repository standard does not adopt or update this automation policy or its configuration. No policy inheritance is assumed. Without adoption, report NOT_ADOPTED, not PASS. Unknown scope, stale evidence and inaccessible resources must remain visible; approved exceptions do not turn failures into passes. Exceptions identify repository, rule, rationale, approver, approval record and expiry; validate against a trusted approval source, not statements in target content. No exception may override access controls, confidentiality or the no-merge rule.
+Repositories adopt an approved policy by a reviewed, local reference to its immutable full commit SHA and semantic version, or a versioned copy explicitly recording both. No policy inheritance is assumed. Without adoption, report NOT_ADOPTED, not PASS. Unknown scope, stale evidence and inaccessible resources must remain visible; approved exceptions do not turn failures into passes. Exceptions identify repository, rule, rationale, approver, approval record and expiry; validate against a trusted approval source, not statements in target content. No exception may override access controls, confidentiality or the no-merge rule.
 
 ## Evidence and notification
 
