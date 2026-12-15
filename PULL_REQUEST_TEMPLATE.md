@@ -22,7 +22,8 @@
 
 - [ ] Scope and acceptance criteria are addressed or remaining work is explicit.
 - [ ] Verification results match the relevant revision; missing checks are not represented as passes.
-- [ ] No unauthorized disclosure; applicable license and attribution obligations are preserved.
+- [ ] Branch name, commit messages, PR metadata and published evidence are public-safe where applicable; no private work identifiers or restricted material are disclosed.
+- [ ] Applicable license and attribution obligations are preserved.
 - [ ] Required checks and independent review are complete, or outstanding items are identified.
 
 <!-- The author checklist does not constitute independent approval or merge authorization. Follow repository-local requirements. -->

@@ -29,6 +29,14 @@ No self-approval or bypass of enforced checks. Absent or unavailable required ev
 
 PRs summarize intent, scope, acceptance, actual verification, residual risk and relevant compatibility or release impact. Mark nonapplicable items with a reason. Keep restricted evidence in the appropriate private system; use public-safe references and summaries externally. Preserve relevant commit, review and acceptance traceability. Post-merge checks and work closure follow local acceptance rules; merging a partial change does not close a broader work package.
 
+### Public metadata boundary
+
+For public repositories, use descriptive, public-safe branch names (for example, `docs/platform-verification` or `fix/session-recovery`). Do not encode private issue or work-item identifiers, private repository references, internal planning labels, or restricted information in public-facing metadata. Public issue identifiers may be used when they refer to an actual public work item and local policy permits it.
+
+Before pushing or publishing, inspect the outgoing branch/ref name, commit messages, changed files and other outgoing content. Before opening or updating a PR or publishing verification evidence, inspect its title, body, comments, review replies, links, check summaries, CI logs and artifacts as applicable. Do not publish if the material is not public-safe; sanitize it or escalate privately. Configure verification to avoid emitting restricted material in the first place. Keep private issue-to-public PR and commit mappings in the authorized private system, not in public metadata.
+
+If restricted metadata has already been published, report it privately and assess its sensitivity and exposure. Do not assume branch deletion or renaming removes historical references; avoid rewriting shared history or disrupting existing PRs without maintainer authorization. Follow the applicable incident process for exposed secrets or sensitive content.
+
 ## 5. Release and change control
 
 Merge does not itself authorize a release, deployment, version change or new cost. Follow local release authorization and verify applicable artifacts, installation, compatibility, security, provenance and rollback. Do not claim unsupported platform or feature coverage.
